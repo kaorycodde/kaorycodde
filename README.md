@@ -2,17 +2,17 @@
   
   <img src="banner.png" width="100%" />
 
-  ### Welcome to <a href="#">Kaory's</a> profile
+  ### Bienvenida al perfil de <a href="#">Kaory</a>
 
   `Detalles organizados, grandes metas ✨`
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=C89FA3&center=true&vCenter=true&width=435&lines=Hello%2C+I'm+Kaory+%F0%9F%8C%99;Artificial+Intelligence+Student+%F0%9F%A4%96;Learning+%26+Building+with+Python+%F0%9F%90%8D;Future+AI+Engineer+%E2%9C%A8" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF7BAC&center=true&vCenter=true&width=500&lines=Hola%2C+soy+Kaory+%F0%9F%8C%99;Estudiante+de+Inteligencia+Artificial+%F0%9F%A4%96;Aprendiendo+y+construyendo+con+Python+%F0%9F%90%8D;Futura+Ingeniera+en+IA+%E2%9C%A8" />
 
 </div>
 
 ---
 
-### 👩‍💻 About me:
+### 👩‍💻 Sobre mí:
 
 - 🔭 Detalles organizados, grandes metas.
 - 🌱 Estudiando **Ingeniería en Inteligencia Artificial**
@@ -22,11 +22,11 @@
 - 🗄️ Explorando bases de datos y diferentes tecnologías
 - 📍 México 🇲🇽
 - ✨ She/Her
-- 🌙 DC: **Kaory**
+- 🌙 **Kaory**
 
 ---
 
-### 💻 Languages & Tools:
+### 💻 Lenguajes y herramientas:
 
 <div align="center">
 
@@ -36,12 +36,11 @@
 
 ---
 
-### 🧠 Currently learning:
+### 🧠 Aprendiendo actualmente:
 
 ```text
-Artificial Intelligence  ███████░░░  70%
+Inteligencia Artificial  ███████░░░  70%
 Python                   ███████░░░  70%
-Algorithms               ██████░░░░  60%
-Data Structures          █████░░░░░  50%
-Databases                █████░░░░░  50%
-Machine Learning         ████░░░░░░  40%
+Algoritmos               ██████░░░░  60%
+Estructura de Datos      █████░░░░░  50%
+Bases de Datos           █████░░░░░  50%
