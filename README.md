@@ -1,7 +1,7 @@
 <div align="center">
   
-  <img src="<img width="1280" height="278" alt="WhatsApp Image 2026-08-25 at 9 50 58 PM" src="https://github.com/user-attachments/assets/765b324b-1361-475d-8e2f-4a4a1a30bfb4" />
-" width="100%" />
+<img width="1280" height="278" alt="WhatsApp Image 2026-08-25 at 9 50 58 PM" src="https://github.com/user-attachments/assets/765b324b-1361-475d-8e2f-4a4a1a30bfb4" />
+
 
   ### Bienvenida al perfil de <a href="#">Kaory</a>
 
