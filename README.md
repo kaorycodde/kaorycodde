@@ -7,7 +7,7 @@
 
   `Detalles organizados, grandes metas ✨`
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF7BAC&center=true&vCenter=true&width=500&lines=Hola%2C+soy+Kaory+%F0%9F%8C%99;Estudiante+de+Inteligencia+Artificial+%F0%9F%A4%96;Aprendiendo+y+construyendo+con+Python+%F0%9F%90%8D;Futura+Ingeniera+en+IA+%E2%9C%A8" />
+  <img src="https://i.pinimg.com/736x/3d/c4/ba/3dc4ba8f5b2cd10e5b0c782500d2ed3c.jpg" />
 
 </div>
 
