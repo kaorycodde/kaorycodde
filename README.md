@@ -1,5 +1,5 @@
 **<div align="center">
-  <img width="100%" src="https://i.pinimg.com/736x/73/75/d5/7375d52b127a338e907d9289349abe26.jpg" />
+  <img width="100%" src="https://i.pinimg.com/1200x/ac/78/10/ac7810d3729c725f7f7da88a50f8babf.jpg" />
   
   ### Bienvenida al perfil de Maggycodde ♡
   `Detalles organizados, grandes metas ✨`
